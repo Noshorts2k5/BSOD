@@ -1,16 +1,16 @@
 services:
   windows:
     image: dockurr/windows
-    container_name: dhv-windows-98
+    container_name: dhv
     environment:
       LANGUAGE: "English"
       REGION: "en-US"
       KEYBOARD: "en-US"
-      VERSION: "98"
+      VERSION: "2k"
       USERNAME: "DHV"
       PASSWORD: "12345678"
       AUDIO: "Y"
-      RAM_SIZE: "512M"
+      RAM_SIZE: "4G"
       CPU_CORES: "1"
       DISK_SIZE: "8G"
     devices:
