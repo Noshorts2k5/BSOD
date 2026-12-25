@@ -1,18 +1,18 @@
 services:
   windows:
     image: dockurr/windows
-    container_name: chines-windows
+    container_name: dhv-windows-98
     environment:
       LANGUAGE: "English"
       REGION: "en-US"
       KEYBOARD: "en-US"
-      VERSION: "xp"
-      USERNAME: "BSOD"
-      PASSWORD: "bsod"
+      VERSION: "98"
+      USERNAME: "DHV"
+      PASSWORD: "12345678"
       AUDIO: "Y"
-      RAM_SIZE: "1G"
+      RAM_SIZE: "512M"
       CPU_CORES: "1"
-      DISK_SIZE: "32G"
+      DISK_SIZE: "8G"
     devices:
       - /dev/kvm
       - /dev/net/tun
