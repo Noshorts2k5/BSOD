@@ -6,13 +6,13 @@ services:
       LANGUAGE: "English"
       REGION: "en-US"
       KEYBOARD: "en-US"
-      VERSION: "2k"
-      USERNAME: "DHV"
-      PASSWORD: "12345678"
+      VERSION: "10l"
+      USERNAME: "Qin"
+      PASSWORD: "12345678901234567890"
       AUDIO: "Y"
-      RAM_SIZE: "4G"
-      CPU_CORES: "1"
-      DISK_SIZE: "8G"
+      RAM_SIZE: "8G"
+      CPU_CORES: "2"
+      DISK_SIZE: "64G"
     devices:
       - /dev/kvm
       - /dev/net/tun
