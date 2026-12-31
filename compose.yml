@@ -1,18 +1,18 @@
 services:
   windows:
     image: dockurr/windows
-    container_name: dhv
+    container_name: bio
     environment:
       LANGUAGE: "English"
       REGION: "en-US"
       KEYBOARD: "en-US"
-      VERSION: "10l"
-      USERNAME: "Qin"
-      PASSWORD: "12345678901234567890"
+      VERSION: "https://archive.org/download/windows-xp-professional-x64-edition/Windows%20XP%20Professional%2064-bit%20Corporate%20Edition.iso"
+      USERNAME: "Admin"
+      PASSWORD: "12345678"
       AUDIO: "Y"
-      RAM_SIZE: "8G"
+      RAM_SIZE: "4G"
       CPU_CORES: "2"
-      DISK_SIZE: "64G"
+      DISK_SIZE: "96G"
     devices:
       - /dev/kvm
       - /dev/net/tun
