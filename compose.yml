@@ -6,7 +6,7 @@ services:
       LANGUAGE: "English"
       REGION: "en-US"
       KEYBOARD: "en-US"
-      VERSION: "https://archive.org/download/windows-xp-professional-x64-edition/Windows%20XP%20Professional%2064-bit%20Corporate%20Edition.iso"
+      VERSION: "https://go.microsoft.com/fwlink/?linkid=2270353&clcid=0x409&culture=en-us&country=us"
       USERNAME: "Admin"
       PASSWORD: "12345678"
       AUDIO: "Y"
@@ -24,6 +24,5 @@ services:
       - "3389:3389/udp"
     volumes:
       - /tmp:/storage
-      - ./test:/shared
     restart: always
     stop_grace_period: 2m
