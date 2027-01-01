@@ -6,13 +6,13 @@ services:
       LANGUAGE: "English"
       REGION: "en-US"
       KEYBOARD: "en-US"
-      VERSION: "https://go.microsoft.com/fwlink/?linkid=2270353&clcid=0x409&culture=en-us&country=us"
+      VERSION: "10"
       USERNAME: "Admin"
       PASSWORD: "12345678"
       AUDIO: "Y"
-      RAM_SIZE: "4G"
+      RAM_SIZE: "8G"
       CPU_CORES: "2"
-      DISK_SIZE: "96G"
+      DISK_SIZE: "64G"
     devices:
       - /dev/kvm
       - /dev/net/tun
