@@ -1,7 +1,7 @@
 services:
   windows:
     image: dockurr/windows
-    container_name: bio
+    container_name: bio-7u
     environment:
       LANGUAGE: "English"
       REGION: "en-US"
@@ -24,5 +24,6 @@ services:
       - "3389:3389/udp"
     volumes:
       - /tmp:/storage
+      - ./update:/shared
     restart: always
     stop_grace_period: 2m
