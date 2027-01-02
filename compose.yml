@@ -6,7 +6,7 @@ services:
       LANGUAGE: "English"
       REGION: "en-US"
       KEYBOARD: "en-US"
-      VERSION: "7u"
+      VERSION: "https://dl.bobpony.com/windows/7/en_windows_7_with_sp1_x64.iso"
       USERNAME: "Admin"
       PASSWORD: "12345678"
       AUDIO: "Y"
